@@ -1,0 +1,51 @@
+/* German translation. Keys are the English source strings. */
+
+/* Main window */
+"No Audio Files" = "Keine Audiodateien";
+"Drag files here or click “Add”." = "Dateien hierher ziehen oder „Hinzufügen“ klicken.";
+"Add" = "Hinzufügen";
+"Remove" = "Entfernen";
+"Flash Size" = "Flash-Größe";
+"Size" = "Größe";
+"Read from Device" = "Vom Gerät auslesen";
+"Detected automatically" = "Automatisch erkannt";
+"Sample Rate" = "Abtastrate";
+"Rate" = "Rate";
+"Custom" = "Eigene";
+"4.8 kHz" = "4,8 kHz";
+"Write to Device" = "Auf Gerät schreiben";
+"Error" = "Fehler";
+"Room for about %lld s" = "Platz für ca. %lld s";
+"Flash size unknown" = "Flash-Größe unbekannt";
+
+/* Status bar */
+"Ready" = "Bereit";
+"Reading flash ID …" = "Lese Flash-ID …";
+"Flash detected: %@" = "Flash erkannt: %@";
+"Cannot read flash ID – please choose the size manually" = "Flash-ID nicht lesbar – bitte Größe manuell wählen";
+"Converting …" = "Konvertiere …";
+"Converting %@ …" = "Konvertiere %@ …";
+"Packing audio files …" = "Packe Audiodateien …";
+"Connecting to SPI flash …" = "Verbinde mit SPI-Flash …";
+"Erasing flash …" = "Lösche Flash …";
+"Writing … %lld %%" = "Schreibe … %lld %%";
+"Done" = "Fertig";
+"Write successful" = "Schreiben erfolgreich";
+
+/* Errors */
+"At most %lld audio files are possible." = "Maximal %lld Audiodateien möglich.";
+"Please choose the flash size first." = "Bitte zuerst die Flash-Größe wählen.";
+"No Sound Loader device found on USB." = "Kein Sound-Loader-Gerät per USB gefunden.";
+"Not implemented: %@" = "Noch nicht implementiert: %@";
+"USB error: %@" = "USB-Fehler: %@";
+"No audio files selected." = "Keine Audiodateien ausgewählt.";
+"Not enough flash memory: %lld KiB needed, %lld KiB available." = "Der Flash-Speicher reicht nicht: benötigt %lld KiB, verfügbar %lld KiB.";
+"%@: unsupported format (for OGG/WMA please install ffmpeg: brew install ffmpeg)." = "%@: Format wird nicht unterstützt (für OGG/WMA bitte ffmpeg installieren: brew install ffmpeg).";
+"Conversion failed: %@" = "Konvertierung fehlgeschlagen: %@";
+"The audio file contains no samples." = "Die Audiodatei enthält keine Samples.";
+"The audio file is too short." = "Die Audiodatei ist zu kurz.";
+
+/* About / Help menu */
+"About Sound Loader" = "Über Sound Loader";
+"Sound Loader on GitHub" = "Sound Loader auf GitHub";
+"Writes sounds to W55U01 sound modules." = "Bespielt W55U01-Soundmodule.";

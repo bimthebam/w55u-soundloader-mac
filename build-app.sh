@@ -3,8 +3,10 @@
 set -euo pipefail
 cd "${0:A:h}"
 
-swift build -c release
-BIN="$(swift build -c release --show-bin-path)/SoundLoader"
+# Universal binary (Apple Silicon + Intel)
+BUILD=(swift build -c release --arch arm64 --arch x86_64)
+"${BUILD[@]}"
+BIN="$("${BUILD[@]}" --show-bin-path)/SoundLoader"
 APP="dist/Sound Loader.app"
 
 rm -rf "$APP"
@@ -33,4 +35,6 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 PLIST
 
 codesign --force --sign - "$APP"
-echo "Built: $APP"
+VERSION=$(/usr/libexec/PlistBuddy -c "Print CFBundleShortVersionString" "$APP/Contents/Info.plist")
+ditto -c -k --keepParent "$APP" "dist/SoundLoader-$VERSION-macOS.zip"
+echo "Built: $APP and dist/SoundLoader-$VERSION-macOS.zip"

@@ -28,6 +28,10 @@ Tested with an 8 MBit (1 MiB) board. If yours works too, or doesn't, please open
 
 > **Power:** the board requests 500 mA. Plug it **directly into the Mac** or a powered hub. On a bus-powered port, such as the one on an Apple keyboard, macOS never activates it and the app reports "no device found".
 
+## Download
+
+Get `SoundLoader-<version>-macOS.zip` from [Releases](https://github.com/bimthebam/w55u-soundloader-mac/releases). It is a universal app for Apple Silicon and Intel and needs macOS 14 or later. The app is not notarized, so on first launch right-click it and choose **Open**. If macOS still blocks it, allow it under System Settings → Privacy & Security.
+
 ## Build
 
 Requires Xcode or the Command Line Tools (Swift 5.9+) and macOS 14 or later.
@@ -38,7 +42,7 @@ swift build -c release           # sltool: .build/release/sltool
 swift test -c release -Xswiftc -enable-testing
 ```
 
-The app is only ad-hoc signed. On first launch, right-click it and choose **Open**.
+The build script creates a universal, ad-hoc signed app and a zip for releases.
 
 ## Command-line tool
 
